@@ -112,7 +112,7 @@ export default function DetailScreen() {
   if (loading) {
     return (
       <ThemedView style={styles.center}>
-        <ThemedText>Laster...</ThemedText>
+        <ThemedText testID="loader">Laster...</ThemedText>
       </ThemedView>
     );
   }
